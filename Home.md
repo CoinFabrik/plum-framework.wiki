@@ -22,7 +22,7 @@ You will get the basic structure of the project as follow:
 
 * build (folder, here the compiled contracts will be stored)
 * contracts (folder, put Solitidy source files inside)
-* [plum_settings.js](plum_settings_doc)
+* [plum_settings.js](Setting-up-the-plum_settings.js-file)
 * [deployment.js](deployment_js_doc)
 
 Also, you can execute several actions using the `plum` application. They are:
