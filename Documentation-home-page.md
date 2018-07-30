@@ -25,3 +25,10 @@ You will get the basic structure of the project as follow:
 * [plum_settings.js](plum_settings_doc)
 * [deployment.js](deployment_js_doc)
 
+Also, you can execute several actions using the `plum` application. They are:
+
+* [init](init_action_doc)
+* [compile](compile_action_doc)
+* [deploy](deply_action_doc)
+* [exec](exec_action_doc)
+* [console](console_action_doc)
