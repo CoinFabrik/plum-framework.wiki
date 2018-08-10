@@ -2,7 +2,8 @@ When you run the `plum deploy` command, the `deployment.js` file is executed ins
 
 ```
 module.exports = function (resolve, reject) {
-    //remember to call `resolve` or `reject` depending if your code succeedes or throws an error.
+    //remember to call `resolve` or `reject` depending if your code
+    //succeedes or throws an error.
 };
 ```
 
