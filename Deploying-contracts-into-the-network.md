@@ -45,5 +45,5 @@ module.exports = async function () {
 `plum deploy` command supports some optional parameters.
 
 * `--no-compile` : Do not recompile modified smart contract files.
-* `--recompile` : Force a recompilation of all smart contracts no matter if they were modified or not.
+* `--recompile` : Force a recompilation of all smart contracts no matter if they were modified or not from the last compilation.
 * `--network network_name` : Use the specified network link. See [Setting up the plum_settings.js file](Setting-up-the-plum_settings.js-file) for details.
