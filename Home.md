@@ -29,6 +29,6 @@ Also, you can execute several actions using the `plum` application. They are:
 
 * [compile](Compiling-Smart-Contracts)
 * [deploy](Deploying-contracts-into-the-network)
-* [exec](exec_action_doc)
+* [exec](Running-scripts)
 * [console](console_action_doc)
 
