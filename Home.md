@@ -27,7 +27,7 @@ You will get the basic structure of the project as follow:
 
 Also, you can execute several actions using the `plum` application. They are:
 
-* [compile](compile_action_doc)
+* [compile](Compiling-Smart-Contracts)
 * [deploy](Deploying-contracts-into-the-network)
 * [exec](exec_action_doc)
 * [console](console_action_doc)
